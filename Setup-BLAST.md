@@ -1,0 +1,1 @@
+document for how to setup blast
